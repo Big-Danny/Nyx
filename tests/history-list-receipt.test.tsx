@@ -27,6 +27,10 @@ vi.mock("../components/WalletProvider", () => ({
     publicKey: SELF,
     status: "ready",
     friendlyError: mockFriendlyError,
+    notFunded: false,
+    balances: [],
+    reserve: null,
+    refresh: vi.fn(async () => undefined),
   }),
 }));
 
